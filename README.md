@@ -5,6 +5,7 @@
 1. Jalen Davis
 
 2. Malachi Johnson
+3. Jakedrian Wright
 
 ## Part 1 - work done by each member
 ### 1. Jalen Davis
