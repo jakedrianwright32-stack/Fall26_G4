@@ -20,6 +20,13 @@ The application is designed to make grade calculations easier, reduce calculatio
 ## Section 3: Project 2 — Prototypes
 
 The original Project 2 prototype was designed as a simple grade calculator with a main screen and results screen.
+**Project 2 Prototype Screenshot**
+
+The original Project 2 prototype was created using HTML and demonstrates the Final Grade Calculator interface. A screenshot of the working prototype is included in the Project 5 Documentation folder.
+
+**Screenshot file:** `Project/Project2_Prototype.png`
+
+The screenshot shows the grade-entry fields, Calculate Grade button, and calculated course grade.
 
 ### Main Screen
 - Application title: Final Grade Calculator
